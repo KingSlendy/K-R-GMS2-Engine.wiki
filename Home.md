@@ -1,3 +1,6 @@
+This is just like a general page to help keep track of potential issues to fix / ideas that would be cool to add.
+
+
 # Player
 Transforming has a 1f delay for your sprite, and looks really ugly. (Minor)
 
