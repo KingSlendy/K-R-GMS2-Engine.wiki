@@ -9,11 +9,11 @@ Fix bullets hstringing through objects like buttons or shoot refreshers. (Minor)
 
 
 # Blocks
-Jumping into the corners of a dynamic block while it's moving will clip you inside of it. (Major)
+Dynamic blocks don't have adequate Corner collision detection. (Major)
 
-Push blocks will need funny changes. (Major)
+Push blocks should be able to go sideways. Preferably, their gravity_direction can be set as a definition. (Major)
 
-Preferably, I want to add slopes. (Very Major)
+Hopefully, we can add slopes. (Very Major)
 
 
 
